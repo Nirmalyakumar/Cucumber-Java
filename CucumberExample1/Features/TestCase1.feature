@@ -1,9 +1,10 @@
-Feature: Login Functionality
+Feature: Failed Test Case
 
-Scenario: Login with invalid password
-    Given the user is on the login page
-    When the user enters username "student"
-    And the user enters password "incorrectPassword"
-    And the user clicks on the Submit button
-    Then an error message should be displayed
-    And the error message should be "Your password is invalid!"
+  Scenario: Login With Invalid UserName
+    Given User should open Chrome Browser
+    When User should Enter url in Browser
+    When User should Navigate to Home Page
+    And Enter Invalid UserName and Valid Password in Edit Box
+    And Click On Login PushButton
+    Then Error Message should be displayed
+    And Verify Error Message Text

@@ -1,11 +1,9 @@
-Feature: Checking Login & Logout Functionality
+Feature: Checking login Functionality 
 
-Scenario: Successful Login with Valid Credentials
-	Given User should open Chrome Browser
-	When User should Enter URL in Browser
-	When User should navigate Home page
-	And Enter Username and Password in Edit Box
-	And Click on Login PushButton
-	Then Message Displayed Login Successfully
-	
-
+  Scenario: Successful Login with Valid Credentials
+    Given User should open Chrome Browser
+    When User should Enter url in Browser
+    When User should Navigate Home Page
+    And Enter UserName and Password in Edit Box
+    And Click On Login PushButton
+    Then Message displayed Login Successfully
